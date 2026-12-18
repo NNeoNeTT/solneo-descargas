@@ -1,0 +1,33 @@
+# MoneySys
+
+Tu central personal de finanzas: deudas y préstamos en cuotas con avisos de vencimiento, pagos y cobros fijos,
+bienes (vehículos, terrenos e inmuebles), documentos con vencimiento e informes. Todo se guarda en tu propio
+teléfono: sin cuentas ni servidores. Se puede sincronizar con la PC por QR, en el WiFi de tu casa.
+
+## Descargar la última versión
+
+| Plataforma | Archivo |
+|---|---|
+| Android 8.0 o posterior | [MoneySys.apk](https://github.com/NNeoNeTT/solneo-descargas/releases/download/moneysys-latest/MoneySys.apk) |
+
+Versiones anteriores: [releases que empiezan por `moneysys-v`](https://github.com/NNeoNeTT/solneo-descargas/releases).
+
+## Instalar
+
+**Android.**
+1. Descargá `MoneySys.apk` en el teléfono y abrila.
+2. Si Android avisa de que no puede instalar apps de esa fuente, tocá **Ajustes** y activá **Permitir de esta fuente**; después volvé atrás.
+3. Tocá **Instalar**. Si Google Play Protect pregunta, elegí **Instalar de todas formas** (la app no viene de Google Play).
+
+Desde la 2.2.0, la app avisa sola cuando hay una versión nueva; las nuevas versiones se instalan encima y conservan tus datos.
+Si tenías una versión de prueba instalada, desinstalala antes (está firmada con otra clave).
+
+## Comprobar la firma de la APK
+
+La APK está firmada por **SolNeo Corp.** Huella SHA-256 del certificado:
+
+```
+90a4a671aa59e9bc4df6a14640adab0c2d44ca5c46b22bc961940ec4e4b3390b
+```
+
+Todas las versiones llevan esta misma huella. El SHA-256 de cada archivo está en las notas de su release.
