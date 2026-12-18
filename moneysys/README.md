@@ -2,7 +2,7 @@
 
 Tu central personal de finanzas: deudas y préstamos en cuotas con avisos de vencimiento, pagos y cobros fijos,
 bienes (vehículos, terrenos e inmuebles), documentos con vencimiento e informes. Todo se guarda en tu propio
-teléfono: sin cuentas ni servidores. Se puede sincronizar con la PC por QR, en el WiFi de tu casa.
+equipo: sin cuentas ni servidores. La PC y el celular se sincronizan por QR, en el WiFi de tu casa.
 
 ## Descargar la última versión
 
@@ -15,6 +15,8 @@ teléfono: sin cuentas ni servidores. Se puede sincronizar con la PC por QR, en 
 Versiones anteriores: [releases que empiezan por `moneysys-v`](https://github.com/NNeoNeTT/solneo-descargas/releases).
 
 ## Instalar
+
+**Windows.** Los `.exe` no tienen firma digital, así que la primera vez Windows SmartScreen muestra «Windows protegió tu PC». Tocá **Más información → Ejecutar de todas formas**. El instalador se actualiza solo con cada versión nueva y conserva tus datos (`%APPDATA%\MoneySys`). Para sincronizar con el celular, cuando Windows pregunte si MoneySys puede usar la red, elegí **Redes privadas** y **Permitir**.
 
 **Android.**
 1. Descargá `MoneySys.apk` en el teléfono y abrila.
