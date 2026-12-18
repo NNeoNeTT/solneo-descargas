@@ -8,6 +8,8 @@ teléfono: sin cuentas ni servidores. Se puede sincronizar con la PC por QR, en 
 
 | Plataforma | Archivo |
 |---|---|
+| Windows (instalador) | [MoneySys-Setup.exe](https://github.com/NNeoNeTT/solneo-descargas/releases/download/moneysys-latest/MoneySys-Setup.exe) |
+| Windows (portable, sin instalar) | [MoneySys-Portable.exe](https://github.com/NNeoNeTT/solneo-descargas/releases/download/moneysys-latest/MoneySys-Portable.exe) |
 | Android 8.0 o posterior | [MoneySys.apk](https://github.com/NNeoNeTT/solneo-descargas/releases/download/moneysys-latest/MoneySys.apk) |
 
 Versiones anteriores: [releases que empiezan por `moneysys-v`](https://github.com/NNeoNeTT/solneo-descargas/releases).
@@ -19,7 +21,7 @@ Versiones anteriores: [releases que empiezan por `moneysys-v`](https://github.co
 2. Si Android avisa de que no puede instalar apps de esa fuente, tocá **Ajustes** y activá **Permitir de esta fuente**; después volvé atrás.
 3. Tocá **Instalar**. Si Google Play Protect pregunta, elegí **Instalar de todas formas** (la app no viene de Google Play).
 
-Desde la 2.2.0, la app avisa sola cuando hay una versión nueva; las nuevas versiones se instalan encima y conservan tus datos.
+Desde la 2.2.0, la app se actualiza sola en Windows (instalador) y avisa cuando hay una versión nueva en Android y en la portable; las nuevas versiones se instalan encima y conservan tus datos.
 Si tenías una versión de prueba instalada, desinstalala antes (está firmada con otra clave).
 
 ## Comprobar la firma de la APK

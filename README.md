@@ -9,7 +9,7 @@ Más información sobre cada sistema: **[nneonett.github.io/solneo-web](https://
 | App | Windows | Android | Detalles |
 |---|---|---|---|
 | **NeoPDF** — herramientas PDF que trabajan en tu propio equipo | [Instalador](https://github.com/NNeoNeTT/solneo-descargas/releases/download/neopdf-latest/NeoPDF-Setup.exe) · [Portable](https://github.com/NNeoNeTT/solneo-descargas/releases/download/neopdf-latest/NeoPDF-Portable.exe) | [APK](https://github.com/NNeoNeTT/solneo-descargas/releases/download/neopdf-latest/NeoPDF.apk) | [neopdf/](neopdf/README.md) |
-| **MoneySys** — tu central personal de finanzas, deudas, bienes y documentos | — | [APK](https://github.com/NNeoNeTT/solneo-descargas/releases/download/moneysys-latest/MoneySys.apk) | [moneysys/](moneysys/README.md) |
+| **MoneySys** — tu central personal de finanzas, deudas, bienes y documentos | [Instalador](https://github.com/NNeoNeTT/solneo-descargas/releases/download/moneysys-latest/MoneySys-Setup.exe) · [Portable](https://github.com/NNeoNeTT/solneo-descargas/releases/download/moneysys-latest/MoneySys-Portable.exe) | [APK](https://github.com/NNeoNeTT/solneo-descargas/releases/download/moneysys-latest/MoneySys.apk) | [moneysys/](moneysys/README.md) |
 
 ## Cómo se organizan las descargas
 
