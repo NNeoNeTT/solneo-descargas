@@ -30,7 +30,7 @@ Versiones anteriores: [releases que empiezan por `toolbox-demo-v`](https://githu
   Descargas.
 - **Android:** descarga `ToolBox-Demo.apk` en el teléfono y ábrela. Si Android lo pide, permite instalar apps de esa
   fuente. Los PDF se guardan en Documentos/ToolBox y se pueden compartir por WhatsApp, Gmail o Drive.
-- Prueba **Mi empresa** (el botón del edificio, arriba a la derecha) para ver los documentos con otro nombre, color
+- Prueba **Mi empresa** (el botón del edificio: abajo en el menú de Windows, arriba en el celular) para ver los documentos con otro nombre, color
   y logo.
 
 ## La versión para tu empresa
